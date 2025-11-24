@@ -1,0 +1,2274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suhastha Creations - Authentic GI Tagged Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary-color: #6B2C3E;
+        --secondary-color: #D4AF37;
+        --accent-gold: #C9A961;
+        --accent-burgundy: #8B4A5C;
+        --accent-color: #F8F5F0;
+        --text-dark: #4A2C35;
+        --text-light: #7A5A6B;
+        --text-lighter: #9A8A95;
+        --white: #FFFFFF;
+        --bg-light: #FEFCF9;
+        --bg-cream: #FAF7F2;
+        --gradient-1: linear-gradient(135deg, #6B2C3E 0%, #8B4A5C 50%, #6B2C3E 100%);
+        --gradient-2: linear-gradient(135deg, #C9A961 0%, #D4AF37 50%, #E5C158 100%);
+        --gradient-3: linear-gradient(135deg, #8B4A5C 0%, #A55A6C 100%);
+        --gradient-luxury: linear-gradient(135deg, #6B2C3E 0%, #8B4A5C 30%, #C9A961 70%, #D4AF37 100%);
+        --shadow: 0 20px 60px rgba(107, 44, 62, 0.15);
+        --shadow-hover: 0 30px 80px rgba(107, 44, 62, 0.25);
+        --shadow-luxury: 0 25px 70px rgba(201, 169, 97, 0.3);
+        --border-luxury: 1px solid rgba(201, 169, 97, 0.25);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: 'Montserrat', sans-serif;
+        color: var(--text-dark);
+        line-height: 1.7;
+        overflow-x: hidden;
+        background: var(--bg-light);
+        font-weight: 400;
+        letter-spacing: 0.3px;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 500;
+        line-height: 1.3;
+        letter-spacing: 0.5px;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      button {
+        font-family: inherit;
+        cursor: pointer;
+        border: none;
+        outline: none;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .section {
+        padding: 80px 0;
+      }
+
+      .section-title {
+        font-size: 3.5rem;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        color: var(--primary-color);
+        font-weight: 500;
+        letter-spacing: 1px;
+        position: relative;
+        display: inline-block;
+        width: 100%;
+      }
+
+      .section-title::after {
+        content: '';
+        position: absolute;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background: var(--gradient-2);
+        border-radius: 4px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        color: var(--text-light);
+        font-size: 1.15rem;
+        max-width: 700px;
+        margin: 3rem auto 4rem;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        line-height: 1.8;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 16px 40px;
+        border-radius: 12px;
+        font-weight: 500;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        font-size: 0.95rem;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        font-family: 'Montserrat', sans-serif;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.1);
+        transition: left 0.4s ease;
+      }
+
+      .btn:hover::before {
+        left: 100%;
+      }
+
+      .btn-primary {
+        background: var(--gradient-1);
+        color: var(--white);
+        box-shadow: var(--shadow-luxury);
+        border: 2px solid transparent;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-hover);
+        border-color: var(--accent-gold);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--primary-color);
+        border: 2px solid var(--primary-color);
+      }
+
+      .btn-secondary:hover {
+        background: var(--primary-color);
+        color: var(--white);
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+      }
+
+      .learn-more-btn {
+        background: transparent;
+        color: var(--primary-color);
+        border: 2px solid var(--primary-color);
+        padding: 12px 30px;
+        font-size: 0.95rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 1rem;
+        border-radius: 10px;
+      }
+
+      .learn-more-btn:hover {
+        background: var(--primary-color);
+        color: var(--white);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+      }
+
+      /* Navbar */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: rgba(254, 252, 249, 0.85);
+        backdrop-filter: blur(20px) saturate(180%);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 30px rgba(107, 44, 62, 0.1);
+        border-bottom: 1px solid rgba(201, 169, 97, 0.15);
+      }
+
+      .navbar.scrolled {
+        background: rgba(254, 252, 249, 0.95);
+        box-shadow: 0 8px 40px rgba(107, 44, 62, 0.15);
+        border-bottom: 1px solid rgba(201, 169, 97, 0.2);
+      }
+
+      .nav-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+      }
+
+      .logo {
+        cursor: pointer;
+        transition: transform 0.3s ease;
+      }
+
+      .logo:hover {
+        transform: scale(1.05);
+      }
+
+      .logo h2 {
+        font-size: 1.75rem;
+        color: var(--primary-color);
+        margin: 0;
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 500;
+        letter-spacing: 1px;
+      }
+
+      .logo .tagline {
+        font-size: 0.7rem;
+        color: var(--accent-gold);
+        display: block;
+        font-weight: 300;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-family: 'Montserrat', sans-serif;
+        margin-top: 2px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .nav-links a {
+        color: var(--text-dark);
+        font-weight: 400;
+        transition: all 0.3s ease;
+        position: relative;
+        padding: 0.5rem 0;
+        font-size: 0.9rem;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background: var(--gradient-2);
+        transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .nav-links a:hover {
+        color: var(--accent-gold);
+        letter-spacing: 1px;
+      }
+
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      .mobile-menu-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        padding: 0.5rem;
+      }
+
+      .mobile-menu-toggle span {
+        width: 25px;
+        height: 2px;
+        background: var(--primary-color);
+        transition: all 0.3s ease;
+      }
+
+      /* Hero */
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        padding-top: 80px;
+      }
+
+      .hero-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--bg-light);
+        z-index: -2;
+      }
+
+
+      .hero-content {
+        text-align: center;
+        color: var(--text-dark);
+        z-index: 1;
+        max-width: 800px;
+        padding: 2rem;
+      }
+
+      .hero-title {
+        font-size: 4.5rem;
+        margin-bottom: 2rem;
+        line-height: 1.1;
+        font-weight: 400;
+        letter-spacing: 2px;
+        color: var(--primary-color);
+      }
+
+      .hero-title .highlight {
+        display: block;
+        color: var(--accent-gold);
+        font-size: 3rem;
+        margin-top: 0.75rem;
+        font-weight: 300;
+        letter-spacing: 3px;
+      }
+
+      .hero-description {
+        font-size: 1.25rem;
+        margin-bottom: 3rem;
+        line-height: 2;
+        color: var(--text-light);
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        max-width: 750px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      /* About */
+      .about {
+        background: var(--bg-cream);
+        position: relative;
+      }
+
+      .about::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: var(--gradient-2);
+        opacity: 0.3;
+      }
+
+      .about-content {
+        display: grid;
+        gap: 5rem;
+      }
+
+      .about-text {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .about-text h3 {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        margin-bottom: 2rem;
+        font-weight: 400;
+        letter-spacing: 1px;
+      }
+
+      .about-text p {
+        font-size: 1.15rem;
+        color: var(--text-light);
+        margin-bottom: 2rem;
+        line-height: 2;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .about-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .feature-card {
+        background: var(--white);
+        padding: 3rem 2.5rem;
+        border-radius: 20px;
+        text-align: center;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        border: var(--border-luxury);
+        box-shadow: var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .feature-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(201, 169, 97, 0.05), transparent);
+        transition: left 0.6s ease;
+      }
+
+      .feature-card:hover::before {
+        left: 100%;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-15px);
+        box-shadow: var(--shadow-luxury);
+        border-color: var(--accent-gold);
+      }
+
+      .feature-icon {
+        font-size: 3.5rem;
+        margin-bottom: 1.5rem;
+        display: block;
+        filter: drop-shadow(0 4px 8px rgba(201, 169, 97, 0.2));
+      }
+
+      .feature-card h4 {
+        font-size: 1.5rem;
+        color: var(--primary-color);
+        margin-bottom: 1.25rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .feature-card p {
+        color: var(--text-light);
+        line-height: 1.8;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+      }
+
+      /* GI Education */
+      .gi-education {
+        background: var(--bg-cream);
+        position: relative;
+      }
+
+      .gi-education::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: var(--gradient-2);
+        opacity: 0.3;
+      }
+
+      .gi-explanation {
+        max-width: 900px;
+        margin: 0 auto 4rem;
+      }
+
+      .gi-content {
+        background: var(--white);
+        padding: 3rem;
+        border: var(--border-luxury);
+        box-shadow: var(--shadow);
+        border-radius: 20px;
+      }
+
+      .gi-content h3 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .gi-content p {
+        color: var(--text-light);
+        line-height: 2;
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .gi-content p:last-of-type {
+        margin-bottom: 2rem;
+      }
+
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 4rem;
+      }
+
+      .benefit-card {
+        background: var(--white);
+        padding: 2.5rem 2rem;
+        border: var(--border-luxury);
+        box-shadow: var(--shadow);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        text-align: center;
+        border-radius: 20px;
+      }
+
+      .benefit-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-luxury);
+        border-color: var(--accent-gold);
+      }
+
+      .benefit-icon {
+        font-size: 2.5rem;
+        color: var(--accent-gold);
+        margin-bottom: 1.5rem;
+        display: block;
+        font-weight: bold;
+      }
+
+      .benefit-card h4 {
+        font-size: 1.3rem;
+        color: var(--primary-color);
+        margin-bottom: 1rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .benefit-card p {
+        color: var(--text-light);
+        line-height: 1.8;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+        font-size: 1rem;
+      }
+
+      /* Products */
+      .products {
+        background: var(--white);
+        position: relative;
+      }
+
+      .products::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: var(--gradient-2);
+        opacity: 0.3;
+      }
+
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 3rem;
+        margin-top: 4rem;
+      }
+
+      .product-card {
+        background: var(--white);
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        display: flex;
+        flex-direction: column;
+        border: var(--border-luxury);
+        position: relative;
+      }
+
+      .product-card::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(135deg, rgba(201, 169, 97, 0) 0%, rgba(201, 169, 97, 0.02) 100%);
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+
+      .product-card:hover::after {
+        opacity: 1;
+      }
+
+      .product-card:hover {
+        transform: translateY(-15px);
+        box-shadow: var(--shadow-luxury);
+        border-color: var(--accent-gold);
+      }
+
+      .product-image {
+        position: relative;
+        background: var(--gradient-1);
+        padding: 4rem 2rem;
+        text-align: center;
+        min-height: 250px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .product-image::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+          radial-gradient(circle at 50% 50%, rgba(201, 169, 97, 0.1) 0%, transparent 70%);
+        animation: pulse 8s ease-in-out infinite;
+      }
+
+      .product-icon {
+        font-size: 5.5rem;
+        filter: drop-shadow(0 6px 15px rgba(0, 0, 0, 0.3));
+        position: relative;
+        z-index: 1;
+      }
+
+      .gi-badge {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: var(--gradient-2);
+        color: var(--text-dark);
+        padding: 0.6rem 1.2rem;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        box-shadow: var(--shadow);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        z-index: 2;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .product-content {
+        padding: 2.5rem;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        background: var(--white);
+      }
+
+      .product-content h3 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 1.25rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .product-content > p {
+        color: var(--text-light);
+        margin-bottom: 2rem;
+        line-height: 1.9;
+        flex-grow: 1;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+      }
+
+      .product-btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 0.5rem;
+      }
+
+      /* Artisan Stories */
+      .artisan-stories {
+        background: var(--white);
+        position: relative;
+      }
+
+      .artisan-stories::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: var(--gradient-2);
+        opacity: 0.3;
+      }
+
+      .stories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 3rem;
+        margin-top: 4rem;
+        margin-bottom: 4rem;
+      }
+
+      .story-card {
+        background: var(--bg-cream);
+        padding: 3rem;
+        border: var(--border-luxury);
+        box-shadow: var(--shadow);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+      }
+
+      .story-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(201, 169, 97, 0.05), transparent);
+        transition: left 0.6s ease;
+      }
+
+      .story-card:hover::before {
+        left: 100%;
+      }
+
+      .story-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-luxury);
+        border-color: var(--accent-gold);
+      }
+
+      .story-header {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: var(--border-luxury);
+      }
+
+      .story-icon {
+        font-size: 3.5rem;
+        filter: drop-shadow(0 4px 8px rgba(201, 169, 97, 0.2));
+      }
+
+      .story-header h3 {
+        font-size: 1.75rem;
+        color: var(--primary-color);
+        margin: 0 0 0.5rem 0;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .story-region {
+        color: var(--accent-gold);
+        font-size: 0.9rem;
+        font-weight: 300;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin: 0;
+      }
+
+      .story-craft {
+        color: var(--text-light);
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .story-craft strong {
+        color: var(--primary-color);
+        font-weight: 500;
+      }
+
+      .story-text {
+        color: var(--text-light);
+        line-height: 1.9;
+        margin-bottom: 2rem;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+        font-size: 1.05rem;
+      }
+
+      .story-impact {
+        display: flex;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        background: var(--white);
+        border-left: 4px solid var(--accent-gold);
+        margin-top: 2rem;
+        border-radius: 12px;
+      }
+
+      .impact-icon {
+        font-size: 2rem;
+        flex-shrink: 0;
+      }
+
+      .story-impact strong {
+        color: var(--primary-color);
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+        font-size: 1rem;
+      }
+
+      .story-impact p {
+        color: var(--text-light);
+        margin: 0;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        font-weight: 300;
+      }
+
+      .artisan-message {
+        background: var(--bg-cream);
+        padding: 3rem;
+        border: var(--border-luxury);
+        box-shadow: var(--shadow);
+        margin-top: 3rem;
+        border-radius: 20px;
+      }
+
+      .artisan-message h3 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        text-align: center;
+      }
+
+      .artisan-message > p {
+        color: var(--text-light);
+        line-height: 2;
+        margin-bottom: 2rem;
+        font-size: 1.1rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+        text-align: center;
+      }
+
+      /* Mission */
+      .mission {
+        background: var(--bg-cream);
+        position: relative;
+      }
+
+      .mission::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: var(--gradient-2);
+        opacity: 0.3;
+      }
+
+      .mission-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+      }
+
+      .mission-text {
+        max-width: 100%;
+      }
+
+      .mission-text .section-title {
+        text-align: left;
+        margin-bottom: 2rem;
+      }
+
+      .mission-text .section-title::after {
+        left: 0;
+        transform: none;
+      }
+
+      .mission-highlight {
+        background: var(--gradient-2);
+        padding: 2rem 2.5rem;
+        border-radius: 16px;
+        margin-bottom: 2.5rem;
+        box-shadow: var(--shadow-luxury);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .mission-highlight::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+        animation: rotate 20s linear infinite;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .mission-highlight h3 {
+        color: var(--text-dark);
+        font-size: 1.75rem;
+        margin: 0;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+        font-weight: 400;
+        letter-spacing: 1px;
+      }
+
+      .mission-text p {
+        font-size: 1.15rem;
+        color: var(--text-light);
+        margin-bottom: 2rem;
+        line-height: 2;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .mission-visual {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .visual-card {
+        background: var(--gradient-1);
+        color: var(--white);
+        padding: 3rem 2.5rem;
+        border-radius: 20px;
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+        box-shadow: var(--shadow-luxury);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(201, 169, 97, 0.2);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .visual-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 50% 50%, rgba(201, 169, 97, 0.1) 0%, transparent 70%);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+
+      .visual-card:hover::before {
+        opacity: 1;
+      }
+
+      .visual-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: var(--shadow-hover);
+        border-color: var(--accent-gold);
+      }
+
+      .visual-icon {
+        font-size: 4rem;
+        margin-bottom: 1.5rem;
+        display: block;
+        filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+        position: relative;
+        z-index: 1;
+      }
+
+      .visual-card h4 {
+        font-size: 1.4rem;
+        margin-bottom: 0.75rem;
+        color: var(--white);
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .visual-card p {
+        font-size: 1rem;
+        opacity: 0.92;
+        margin: 0;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .visual-arrow {
+        font-size: 2rem;
+        color: var(--primary-color);
+        font-weight: bold;
+        transform: rotate(90deg);
+      }
+
+      /* Footer */
+      .footer {
+        background: var(--gradient-1);
+        color: var(--white);
+        padding: 5rem 0 2.5rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+          radial-gradient(circle at 20% 30%, rgba(201, 169, 97, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+        pointer-events: none;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 4rem;
+        margin-bottom: 4rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .footer-section h3 {
+        font-size: 2rem;
+        margin-bottom: 0.75rem;
+        color: var(--white);
+        font-weight: 400;
+        letter-spacing: 1px;
+        font-family: 'Cormorant Garamond', serif;
+      }
+
+      .footer-tagline {
+        font-size: 0.8rem;
+        opacity: 0.95;
+        margin-bottom: 1.5rem;
+        color: var(--accent-gold);
+        font-weight: 400;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      .footer-description {
+        line-height: 1.9;
+        opacity: 0.9;
+        font-size: 0.95rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .footer-section h4 {
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+        color: var(--white);
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        font-family: 'Cormorant Garamond', serif;
+      }
+
+      .footer-links {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-links li {
+        margin-bottom: 1rem;
+        opacity: 0.9;
+        transition: all 0.3s ease;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .footer-links li a {
+        color: var(--white);
+        transition: all 0.3s ease;
+      }
+
+      .footer-links li:hover,
+      .footer-links li a:hover {
+        opacity: 1;
+        color: var(--accent-gold);
+        transform: translateX(8px);
+        letter-spacing: 0.5px;
+      }
+
+      .contact-info p {
+        margin-bottom: 1rem;
+        opacity: 0.9;
+        font-size: 0.95rem;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+
+      .social-links a {
+        font-size: 1.5rem;
+        transition: transform 0.3s ease;
+        display: inline-block;
+      }
+
+      .social-links a:hover {
+        transform: scale(1.2);
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(201, 169, 97, 0.3);
+        padding-top: 2.5rem;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+      }
+
+      .footer-bottom p {
+        margin-bottom: 0.75rem;
+        opacity: 0.9;
+        font-size: 0.9rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .footer-mission {
+        font-size: 0.85rem !important;
+        opacity: 0.85 !important;
+        font-style: italic;
+        color: var(--accent-gold) !important;
+        letter-spacing: 0.5px;
+      }
+
+      /* Modal */
+      .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.75);
+        backdrop-filter: blur(5px);
+        z-index: 10000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        animation: fadeIn 0.3s ease;
+      }
+
+      .modal-overlay.active {
+        display: flex;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      .modal-content {
+        background: var(--white);
+        max-width: 800px;
+        width: 100%;
+        max-height: 90vh;
+        overflow-y: auto;
+        position: relative;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        animation: slideUp 0.3s ease;
+        border: 1px solid var(--accent-gold);
+        border-radius: 24px;
+      }
+
+      @keyframes slideUp {
+        from {
+          transform: translateY(50px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      .modal-close {
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        font-size: 2.5rem;
+        color: var(--text-light);
+        cursor: pointer;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        z-index: 1;
+        line-height: 1;
+        border-radius: 50%;
+        backdrop-filter: blur(10px);
+      }
+
+      .modal-close:hover {
+        color: var(--primary-color);
+        transform: rotate(90deg);
+      }
+
+      .modal-title {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        margin: 3rem 3rem 2rem 3rem;
+        padding-right: 3rem;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        font-family: 'Cormorant Garamond', serif;
+      }
+
+      .modal-body {
+        padding: 0 3rem 3rem 3rem;
+        color: var(--text-light);
+        line-height: 1.9;
+        font-size: 1.05rem;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+      }
+
+      .modal-body p {
+        margin-bottom: 1.5rem;
+      }
+
+      .modal-body p:last-child {
+        margin-bottom: 0;
+      }
+
+      .modal-body strong {
+        color: var(--primary-color);
+        font-weight: 500;
+      }
+
+      .modal-body ul {
+        list-style: none;
+        padding: 0;
+        margin: 2rem 0;
+      }
+
+      .modal-body ul li {
+        padding: 1rem 0;
+        padding-left: 2rem;
+        position: relative;
+        color: var(--text-dark);
+        line-height: 1.9;
+      }
+
+      .modal-body ul li::before {
+        content: '→';
+        position: absolute;
+        left: 0;
+        color: var(--accent-gold);
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+
+      .modal-body h3 {
+        font-size: 1.5rem;
+        color: var(--primary-color);
+        margin: 2rem 0 1rem 0;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+      }
+
+      .modal-body h4 {
+        font-size: 1.3rem;
+        color: var(--primary-color);
+        margin: 1.5rem 0 1rem 0;
+        font-weight: 400;
+      }
+
+      /* Animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .fade-in-up {
+        animation: fadeInUp 0.8s ease-out;
+      }
+
+      /* Responsive */
+      @media (max-width: 968px) {
+        .mission-content {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+
+        .mission-text .section-title {
+          text-align: center;
+        }
+
+        .mission-visual {
+          flex-direction: row;
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        .visual-arrow {
+          transform: rotate(0deg);
+        }
+
+        .visual-card {
+          max-width: 200px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .section {
+          padding: 60px 0;
+        }
+        
+        .section-title {
+          font-size: 2.5rem;
+        }
+        
+        .section-title::after {
+          width: 60px;
+        }
+        
+        .section-subtitle {
+          font-size: 1rem;
+        }
+
+        .mobile-menu-toggle {
+          display: flex;
+        }
+
+        .nav-links {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: var(--white);
+          flex-direction: column;
+          padding: 2rem;
+          gap: 1.5rem;
+          box-shadow: 0 10px 30px rgba(107, 44, 62, 0.15);
+          transform: translateY(-100%);
+          opacity: 0;
+          visibility: hidden;
+          transition: all 0.3s ease;
+          border-radius: 0 0 20px 20px;
+        }
+
+        .nav-links.active {
+          transform: translateY(0);
+          opacity: 1;
+          visibility: visible;
+        }
+
+        .logo h2 {
+          font-size: 1.2rem;
+        }
+
+        .logo .tagline {
+          font-size: 0.65rem;
+        }
+
+        .hero-title {
+          font-size: 2.8rem;
+          letter-spacing: 1px;
+        }
+
+        .hero-title .highlight {
+          font-size: 2rem;
+          letter-spacing: 2px;
+        }
+
+        .hero-description {
+          font-size: 1.05rem;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .hero-buttons .btn {
+          width: 100%;
+          max-width: 300px;
+        }
+
+        .about-text h3 {
+          font-size: 1.5rem;
+        }
+
+        .about-text p {
+          font-size: 1rem;
+        }
+
+        .about-features {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+        }
+
+        .gi-content,
+        .gi-importance {
+          padding: 2rem;
+        }
+
+        .gi-content h3,
+        .gi-importance h3 {
+          font-size: 1.5rem;
+        }
+
+        .gi-content p,
+        .importance-text p {
+          font-size: 1rem;
+        }
+
+        .benefits-grid {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+        }
+
+        .products-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .product-content h3 {
+          font-size: 1.5rem;
+        }
+
+        .stories-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .story-card {
+          padding: 2rem;
+        }
+
+        .artisan-message {
+          padding: 2rem;
+        }
+
+        .artisan-message h3 {
+          font-size: 1.5rem;
+        }
+
+        .artisan-message > p,
+        .artisan-message ul li {
+          font-size: 1rem;
+        }
+
+        .mission-highlight h3 {
+          font-size: 1.2rem;
+        }
+
+        .mission-text p,
+        .mission-list li {
+          font-size: 1rem;
+        }
+
+        .mission-visual {
+          flex-direction: column;
+        }
+
+        .visual-arrow {
+          transform: rotate(90deg);
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .footer-section {
+          text-align: center;
+        }
+
+        .social-links {
+          justify-content: center;
+        }
+
+        .modal-overlay {
+          padding: 1rem;
+        }
+
+        .modal-content {
+          max-height: 95vh;
+        }
+
+        .modal-title {
+          font-size: 2rem;
+          margin: 2.5rem 2rem 1.5rem 2rem;
+          padding-right: 2.5rem;
+        }
+
+        .modal-body {
+          padding: 0 2rem 2rem 2rem;
+          font-size: 1rem;
+        }
+
+        .modal-close {
+          top: 1rem;
+          right: 1rem;
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <div class="logo" onclick="scrollToSection('hero')">
+            <h2>Suhastha Creations</h2>
+            <span class="tagline">Authentic GI Tagged Products</span>
+          </div>
+          
+          <div class="nav-links" id="navLinks">
+            <a href="#home" onclick="event.preventDefault(); scrollToSection('hero')">Home</a>
+            <a href="#about" onclick="event.preventDefault(); scrollToSection('about')">About</a>
+            <a href="#gi-education" onclick="event.preventDefault(); scrollToSection('gi-education')">GI Tags</a>
+            <a href="#products" onclick="event.preventDefault(); scrollToSection('products')">Products</a>
+            <a href="#artisans" onclick="event.preventDefault(); scrollToSection('artisans')">Artisans</a>
+            <a href="#mission" onclick="event.preventDefault(); scrollToSection('mission')">Mission</a>
+            <a href="#contact" onclick="event.preventDefault(); scrollToSection('contact')">Contact</a>
+          </div>
+
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-background">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content fade-in-up">
+          <h1 class="hero-title">
+            Where Heritage Meets Authenticity
+            <span class="highlight">Stories of Creative Hands</span>
+          </h1>
+          <p class="hero-description">
+            Connect directly with master artisans through authentic GI-tagged products. Each handwoven saree, 
+            dress material, and handicraft carries the prestigious Geographical Indication certification - your 
+            guarantee of genuine traditional craftsmanship. When you choose Suhastha Creations, you're not just 
+            purchasing a product; you're preserving cultural heritage and empowering artisan communities.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('products')">
+              Explore Products
+            </button>
+            <button class="btn btn-secondary" onclick="scrollToSection('mission')">
+              Our Mission
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section">
+      <div class="container">
+        <h2 class="section-title fade-in-up">About Suhastha Creations</h2>
+        <p class="section-subtitle fade-in-up">
+          Bridging the gap between skilled artisans and passionate customers
+        </p>
+        
+        <div class="about-content">
+          <div class="about-text fade-in-up">
+            <h3>The Trusted Bridge Between Artisans and Conscious Consumers</h3>
+            <p>
+              Suhastha Creations serves as a trusted intermediary, connecting passionate customers who value 
+              authenticity with skilled artisans who have dedicated their lives to preserving traditional 
+              craftsmanship. Every item in our collection is certified with a Geographical Indication (GI) tag—a 
+              mark of authenticity that guarantees both origin and quality.
+            </p>
+            <p>
+              Our business model is built on direct connections. We work closely with artisan communities, 
+              ensuring they receive fair compensation for their exceptional skills. Every purchase you make 
+              directly benefits the weavers and craftspeople who create these masterpieces.
+            </p>
+            <button class="learn-more-btn" onclick="openModal('about-modal')">
+              Learn More About Us
+            </button>
+          </div>
+          
+          <div class="about-features">
+            <div class="feature-card fade-in-up">
+              <div class="feature-icon">🏆</div>
+              <h4>GI Tagged</h4>
+              <p>All products are certified with Geographical Indication tags, ensuring authenticity</p>
+            </div>
+            
+            <div class="feature-card fade-in-up">
+              <div class="feature-icon">👨‍🎨</div>
+              <h4>Direct from Artisans</h4>
+              <p>We connect you directly with skilled weavers and craftspeople</p>
+            </div>
+            
+            <div class="feature-card fade-in-up">
+              <div class="feature-icon">✨</div>
+              <h4>Premium Quality</h4>
+              <p>Handpicked products that meet the highest standards of craftsmanship</p>
+            </div>
+            
+            <div class="feature-card fade-in-up">
+              <div class="feature-icon">❤️</div>
+              <h4>Supporting Communities</h4>
+              <p>Your purchase directly benefits artisan communities and preserves heritage</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GI Education -->
+    <section id="gi-education" class="gi-education section">
+      <div class="container">
+        <h2 class="section-title fade-in-up">Understanding GI Tags</h2>
+        <p class="section-subtitle fade-in-up">
+          Your guarantee of authenticity, quality, and cultural heritage
+        </p>
+
+        <div class="gi-explanation fade-in-up">
+          <div class="gi-content">
+            <h3>What is a Geographical Indication (GI) Tag?</h3>
+            <p>
+              A Geographical Indication (GI) is a sign used on products that have a specific geographical origin 
+              and possess qualities, characteristics, or a reputation that are essentially attributable to that 
+              geographical origin. Think of it as a mark of authenticity that tells you exactly where your product 
+              comes from and guarantees that it was made using traditional methods specific to that region.
+            </p>
+            <button class="learn-more-btn" onclick="openModal('gi-modal')">
+              Learn More About GI Tags
+            </button>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card fade-in-up">
+            <div class="benefit-icon">✓</div>
+            <h4>Authenticity Guaranteed</h4>
+            <p>The GI tag certifies that your product originates from its designated region and is made using traditional methods.</p>
+          </div>
+          
+          <div class="benefit-card fade-in-up" style="animation-delay: 0.1s;">
+            <div class="benefit-icon">✓</div>
+            <h4>Quality Assurance</h4>
+            <p>GI certification ensures that products meet specific quality standards tied to their geographical origin.</p>
+          </div>
+          
+          <div class="benefit-card fade-in-up" style="animation-delay: 0.2s;">
+            <div class="benefit-icon">✓</div>
+            <h4>Cultural Heritage</h4>
+            <p>Each GI-tagged product preserves unique cultural characteristics and traditional knowledge of its region.</p>
+          </div>
+          
+          <div class="benefit-card fade-in-up" style="animation-delay: 0.3s;">
+            <div class="benefit-icon">✓</div>
+            <h4>Artisan Protection</h4>
+            <p>GI tags protect traditional artisans from imitation products and ensure their work is properly recognized.</p>
+          </div>
+          
+          <div class="benefit-card fade-in-up" style="animation-delay: 0.4s;">
+            <div class="benefit-icon">✓</div>
+            <h4>Economic Value</h4>
+            <p>GI certification adds value to products, ensuring artisans receive fair compensation for their expertise.</p>
+          </div>
+          
+          <div class="benefit-card fade-in-up" style="animation-delay: 0.5s;">
+            <div class="benefit-icon">✓</div>
+            <h4>Heritage Preservation</h4>
+            <p>By supporting GI-tagged products, you help preserve traditional techniques for future generations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products section">
+      <div class="container">
+        <h2 class="section-title fade-in-up">Our Products</h2>
+        <p class="section-subtitle fade-in-up">
+          Discover our collection of authentic GI tagged products, each telling a story of heritage and craftsmanship
+        </p>
+        
+        <div class="products-grid">
+          <div class="product-card fade-in-up">
+            <div class="product-image">
+              <div class="product-icon">🎨</div>
+              <div class="gi-badge">GI Tagged</div>
+            </div>
+            <div class="product-content">
+              <h3>Handwoven Sarees</h3>
+              <p>Masterpieces woven by skilled artisans using traditional techniques passed down through generations.</p>
+              <button class="learn-more-btn" onclick="openModal('product-modal-1')">
+                Learn More
+              </button>
+              <button class="btn btn-primary product-btn">
+                Explore Handwoven Sarees
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card fade-in-up" style="animation-delay: 0.2s;">
+            <div class="product-image">
+              <div class="product-icon">👗</div>
+              <div class="gi-badge">GI Tagged</div>
+            </div>
+            <div class="product-content">
+              <h3>Dress Materials</h3>
+              <p>Beautifully woven materials combining traditional craftsmanship with contemporary appeal.</p>
+              <button class="learn-more-btn" onclick="openModal('product-modal-2')">
+                Learn More
+              </button>
+              <button class="btn btn-primary product-btn">
+                Explore Dress Materials
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card fade-in-up" style="animation-delay: 0.4s;">
+            <div class="product-image">
+              <div class="product-icon">🖼️</div>
+              <div class="gi-badge">GI Tagged</div>
+            </div>
+            <div class="product-content">
+              <h3>Traditional Handicrafts</h3>
+              <p>Authentic handicrafts showcasing rich cultural heritage and exceptional artistic skills.</p>
+              <button class="learn-more-btn" onclick="openModal('product-modal-3')">
+                Learn More
+              </button>
+              <button class="btn btn-primary product-btn">
+                Explore Traditional Handicrafts
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artisan Stories -->
+    <section id="artisans" class="artisan-stories section">
+      <div class="container">
+        <h2 class="section-title fade-in-up">The Artisans Behind Your Products</h2>
+        <p class="section-subtitle fade-in-up">
+          Every product carries the story of skilled artisans who dedicate their lives to preserving traditional craftsmanship
+        </p>
+        
+        <div class="stories-grid">
+          <div class="story-card fade-in-up">
+            <div class="story-header">
+              <div class="story-icon">👨‍🎨</div>
+              <div>
+                <h3>Master Weaver Community</h3>
+                <p class="story-region">Traditional Textile Region</p>
+              </div>
+            </div>
+            <div class="story-craft">
+              <strong>Specialty:</strong> Handwoven Sarees & Dress Materials
+            </div>
+            <p class="story-text">Our partner weaver communities have preserved traditional weaving techniques for over five generations. Each artisan spends weeks creating a single piece, using methods passed down through families. The GI tag ensures their work is recognized and protected.</p>
+            <div class="story-impact">
+              <div class="impact-icon">💚</div>
+              <div>
+                <strong>Community Impact:</strong>
+                <p>Supporting 200+ artisan families with fair wages and market access</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-card fade-in-up" style="animation-delay: 0.2s;">
+            <div class="story-header">
+              <div class="story-icon">👨‍🎨</div>
+              <div>
+                <h3>Heritage Craft Artisans</h3>
+                <p class="story-region">Cultural Craft Centers</p>
+              </div>
+            </div>
+            <div class="story-craft">
+              <strong>Specialty:</strong> Traditional Handicrafts
+            </div>
+            <p class="story-text">These skilled craftspeople create unique pieces using age-old techniques that define their cultural identity. Each handicraft carries the story of its maker and the traditions of its region, certified through the GI tag.</p>
+            <div class="story-impact">
+              <div class="impact-icon">💚</div>
+              <div>
+                <strong>Community Impact:</strong>
+                <p>Preserving traditional techniques while providing sustainable livelihoods</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="artisan-message fade-in-up">
+          <h3>Why Artisan Support Matters</h3>
+          <p>
+            Traditional artisans face significant challenges in today's market: lack of direct market access, 
+            unfair compensation, and the threat of their craft being lost to mass production. When you purchase 
+            from Suhastha Creations, you're directly addressing these challenges.
+          </p>
+          <button class="learn-more-btn" onclick="openModal('artisan-modal')">
+            Learn More About Artisan Support
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="mission" class="mission section">
+      <div class="container">
+        <div class="mission-content">
+          <div class="mission-text fade-in-up">
+            <h2 class="section-title">Our Mission</h2>
+            <div class="mission-highlight">
+              <h3>Benefiting Artisans, Connecting Communities</h3>
+            </div>
+            <p>
+              At Suhastha Creations, we operate with a dual mission: <strong>cultural preservation</strong> and 
+              <strong> economic empowerment</strong>. We serve as the trusted bridge between skilled artisans and 
+              conscious consumers who value authenticity, traditional craftsmanship, and social impact.
+            </p>
+            <p>
+              We are more than a retailer; we are an enabler. By connecting customers directly with artisan 
+              communities through authentic GI-tagged products, we ensure fair compensation for artisans and 
+              genuine products for customers.
+            </p>
+            <button class="learn-more-btn" onclick="openModal('mission-modal')">
+              Learn More About Our Mission
+            </button>
+          </div>
+          
+          <div class="mission-visual fade-in-up">
+            <div class="visual-card">
+              <div class="visual-icon">🤝</div>
+              <h4>Direct Connection</h4>
+              <p>Artisans ↔ Customers</p>
+            </div>
+            <div class="visual-arrow">→</div>
+            <div class="visual-card">
+              <div class="visual-icon">💎</div>
+              <h4>Authentic Products</h4>
+              <p>GI Tagged Quality</p>
+            </div>
+            <div class="visual-arrow">→</div>
+            <div class="visual-card">
+              <div class="visual-icon">🌱</div>
+              <h4>Sustainable Impact</h4>
+              <p>Preserving Heritage</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Suhastha Creations</h3>
+            <p class="footer-tagline">Authentic GI Tagged Products</p>
+            <p class="footer-description">
+              Connecting passionate customers with skilled artisans through genuine, 
+              GI certified products that preserve our rich cultural heritage.
+            </p>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home" onclick="event.preventDefault(); scrollToSection('hero')">Home</a></li>
+              <li><a href="#about" onclick="event.preventDefault(); scrollToSection('about')">About</a></li>
+              <li><a href="#gi-education" onclick="event.preventDefault(); scrollToSection('gi-education')">Understanding GI Tags</a></li>
+              <li><a href="#products" onclick="event.preventDefault(); scrollToSection('products')">Products</a></li>
+              <li><a href="#artisans" onclick="event.preventDefault(); scrollToSection('artisans')">Artisan Stories</a></li>
+              <li><a href="#mission" onclick="event.preventDefault(); scrollToSection('mission')">Our Mission</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Products</h4>
+            <ul class="footer-links">
+              <li>Sarees</li>
+              <li>Dress Materials</li>
+              <li>Handicrafts</li>
+              <li>All GI Tagged</li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Contact Us</h4>
+            <div class="contact-info">
+              <p>📧 suhasthacreations@gmail.com</p>
+              <p>📱 +91 91216 14868</p>
+              <div class="social-links">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year"></span> Suhastha Creations. All rights reserved.</p>
+          <p class="footer-mission">Supporting Artisans • Preserving Heritage • Authentic Products</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- About Modal -->
+    <div id="about-modal" class="modal-overlay" onclick="closeModalOnOverlay(event, 'about-modal')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('about-modal')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">About Suhastha Creations</h2>
+        <div class="modal-body">
+          <p>
+            Suhastha Creations serves as a trusted intermediary, connecting passionate customers who value 
+            authenticity with skilled artisans who have dedicated their lives to preserving traditional 
+            craftsmanship. We understand that in today's market, finding genuine, culturally significant 
+            products can be challenging. That's why every item in our collection is certified with a 
+            Geographical Indication (GI) tag—a mark of authenticity that guarantees both origin and quality.
+          </p>
+          <p>
+            <strong>What is a GI Tag?</strong> A Geographical Indication tag certifies that a product 
+            originates from a specific geographical region and possesses unique qualities, characteristics, 
+            or reputation tied to that origin. This certification ensures that the product is made using 
+            traditional methods, maintains cultural authenticity, and meets the highest standards of quality. 
+            When you see the GI tag, you can trust that you're receiving a genuine piece of cultural heritage.
+          </p>
+          <p>
+            Our business model is built on direct connections. We work closely with artisan communities, 
+            ensuring they receive fair compensation for their exceptional skills. Every purchase you make 
+            directly benefits the weavers and craftspeople who create these masterpieces, helping to 
+            sustain traditional livelihoods and preserve art forms for future generations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- GI Modal -->
+    <div id="gi-modal" class="modal-overlay" onclick="closeModalOnOverlay(event, 'gi-modal')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('gi-modal')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Understanding GI Tags</h2>
+        <div class="modal-body">
+          <p>
+            A Geographical Indication (GI) is a sign used on products that have a specific geographical origin 
+            and possess qualities, characteristics, or a reputation that are essentially attributable to that 
+            geographical origin. Think of it as a mark of authenticity that tells you exactly where your product 
+            comes from and guarantees that it was made using traditional methods specific to that region.
+          </p>
+          <p>
+            For example, a GI-tagged saree from a particular region ensures that it was woven using traditional 
+            techniques, patterns, and materials specific to that area. This certification protects both the consumer 
+            (who receives an authentic product) and the artisan (whose traditional knowledge and skills are recognized 
+            and protected).
+          </p>
+          <h3>Why GI Tags Matter to You</h3>
+          <p>
+            <strong>For Conscious Consumers:</strong> When you purchase a GI-tagged product, you can be confident 
+            that you're receiving an authentic piece of cultural heritage. The certification eliminates guesswork 
+            and ensures you're investing in genuine traditional craftsmanship, not mass-produced imitations.
+          </p>
+          <p>
+            <strong>For Artisan Communities:</strong> GI tags provide legal protection and recognition for traditional 
+            artisans. They help preserve cultural identity, protect traditional knowledge, and ensure that artisans 
+            receive fair compensation for their specialized skills. This certification helps sustain traditional 
+            livelihoods and encourages the next generation to continue these crafts.
+          </p>
+          <p>
+            <strong>For Cultural Heritage:</strong> By supporting GI-tagged products, you're actively participating 
+            in the preservation of traditional art forms. Each purchase helps ensure that unique regional techniques, 
+            patterns, and cultural expressions are maintained and passed down to future generations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Modal 1 -->
+    <div id="product-modal-1" class="modal-overlay" onclick="closeModalOnOverlay(event, 'product-modal-1')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('product-modal-1')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Handwoven Sarees</h2>
+        <div class="modal-body">
+          <p>
+            Each saree is a masterpiece woven by skilled artisans using traditional techniques passed down through generations. The GI tag ensures authentic regional patterns, premium quality threads, and genuine craftsmanship. These sarees carry the cultural identity of their place of origin, making each piece a unique expression of heritage.
+          </p>
+          <h4>Key Features:</h4>
+          <ul>
+            <li>GI Certified Authenticity</li>
+            <li>Handwoven by Master Weavers</li>
+            <li>Traditional Regional Patterns</li>
+            <li>Premium Quality Materials</li>
+            <li>Direct Artisan Support</li>
+            <li>Cultural Heritage Preservation</li>
+          </ul>
+          <div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-cream); border-left: 4px solid var(--accent-gold);">
+            <strong style="color: var(--primary-color); display: block; margin-bottom: 0.5rem;">Your Impact:</strong>
+            <p style="margin: 0;">Supporting weaver communities and preserving traditional textile arts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Modal 2 -->
+    <div id="product-modal-2" class="modal-overlay" onclick="closeModalOnOverlay(event, 'product-modal-2')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('product-modal-2')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Dress Materials</h2>
+        <div class="modal-body">
+          <p>
+            Beautifully woven dress materials that combine traditional craftsmanship with contemporary appeal. Each piece is created by skilled artisans who use age-old techniques to produce fabrics of exceptional quality. The GI certification guarantees authentic production methods and regional authenticity.
+          </p>
+          <h4>Key Features:</h4>
+          <ul>
+            <li>GI Tagged Quality</li>
+            <li>Artisan-Woven Excellence</li>
+            <li>Unique Regional Designs</li>
+            <li>Durable Premium Fabric</li>
+            <li>Fair Trade Practices</li>
+            <li>Sustainable Production</li>
+          </ul>
+          <div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-cream); border-left: 4px solid var(--accent-gold);">
+            <strong style="color: var(--primary-color); display: block; margin-bottom: 0.5rem;">Your Impact:</strong>
+            <p style="margin: 0;">Empowering artisan communities through fair compensation and market access</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Modal 3 -->
+    <div id="product-modal-3" class="modal-overlay" onclick="closeModalOnOverlay(event, 'product-modal-3')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('product-modal-3')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Traditional Handicrafts</h2>
+        <div class="modal-body">
+          <p>
+            Authentic handicrafts that showcase the rich cultural heritage and exceptional artistic skills of our artisan partners. Each piece is handcrafted using traditional techniques, ensuring that every item is unique. The GI tag certifies the cultural authenticity and traditional methods of creation.
+          </p>
+          <h4>Key Features:</h4>
+          <ul>
+            <li>Handcrafted Excellence</li>
+            <li>Traditional Techniques</li>
+            <li>Cultural Heritage Authenticity</li>
+            <li>One-of-a-Kind Pieces</li>
+            <li>Artisan Story Behind Each Item</li>
+            <li>Heritage Preservation</li>
+          </ul>
+          <div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-cream); border-left: 4px solid var(--accent-gold);">
+            <strong style="color: var(--primary-color); display: block; margin-bottom: 0.5rem;">Your Impact:</strong>
+            <p style="margin: 0;">Preserving traditional art forms and supporting craft communities</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Artisan Modal -->
+    <div id="artisan-modal" class="modal-overlay" onclick="closeModalOnOverlay(event, 'artisan-modal')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('artisan-modal')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Why Artisan Support Matters</h2>
+        <div class="modal-body">
+          <p>
+            Traditional artisans face significant challenges in today's market: lack of direct market access, 
+            unfair compensation, and the threat of their craft being lost to mass production. When you purchase 
+            from Suhastha Creations, you're directly addressing these challenges. Your support ensures that:
+          </p>
+          <ul>
+            <li>Artisans receive fair compensation that reflects the true value of their skill and time</li>
+            <li>Traditional techniques are preserved and passed to the next generation</li>
+            <li>Artisan communities gain sustainable economic opportunities</li>
+            <li>Cultural heritage is protected and celebrated</li>
+            <li>Consumers can trust in the authenticity of their purchases through GI certification</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mission Modal -->
+    <div id="mission-modal" class="modal-overlay" onclick="closeModalOnOverlay(event, 'mission-modal')">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal('mission-modal')" aria-label="Close modal">×</button>
+        <h2 class="modal-title">Our Mission</h2>
+        <div class="modal-body">
+          <p>
+            At Suhastha Creations, we operate with a dual mission: <strong>cultural preservation</strong> and 
+            <strong> economic empowerment</strong>. We serve as the trusted bridge between skilled artisans and 
+            conscious consumers who value authenticity, traditional craftsmanship, and social impact. Our business 
+            model is built on the principle that every purchase should create meaningful change—for the customer 
+            who receives a genuine product, for the artisan who earns fair compensation, and for the cultural 
+            heritage that is preserved.
+          </p>
+          <p>
+            We are more than a retailer; we are an enabler. By connecting customers directly with artisan 
+            communities through authentic GI-tagged products—handwoven sarees, dress materials, and traditional 
+            handicrafts—we ensure that:
+          </p>
+          <ul>
+            <li>
+              <strong>Artisans receive fair recognition and compensation</strong> for their 
+              exceptional skills and dedication to preserving traditional crafts
+            </li>
+            <li>
+              <strong>Customers get genuine, high-quality products</strong> with guaranteed 
+              authenticity through GI certification
+            </li>
+            <li>
+              <strong>Traditional art forms are preserved</strong> and passed down to future 
+              generations
+            </li>
+            <li>
+              <strong>Heritage communities thrive</strong> through sustainable economic support
+            </li>
+          </ul>
+          <p>
+            <strong>Every product tells a story.</strong> When you choose Suhastha Creations, you're not just 
+            purchasing a beautiful item—you're investing in cultural preservation, supporting traditional livelihoods, 
+            and ensuring that master artisans receive the recognition and fair compensation they deserve. Your purchase 
+            directly benefits the communities that create these authentic products, helping to sustain traditional art 
+            forms for future generations. Together, we're building a movement that values authenticity, honors heritage, 
+            and creates lasting social impact.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Set current year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      // Navbar scroll effect
+      window.addEventListener('scroll', function() {
+        const navbar = document.getElementById('navbar');
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // Smooth scroll function
+      function scrollToSection(id) {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+          // Close mobile menu if open
+          const navLinks = document.getElementById('navLinks');
+          navLinks.classList.remove('active');
+        }
+      }
+
+      // Mobile menu toggle
+      function toggleMobileMenu() {
+        const navLinks = document.getElementById('navLinks');
+        navLinks.classList.toggle('active');
+      }
+
+      // Modal functions
+      function openModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+          modal.classList.remove('active');
+          document.body.style.overflow = 'unset';
+        }
+      }
+
+      function closeModalOnOverlay(event, modalId) {
+        if (event.target.classList.contains('modal-overlay')) {
+          closeModal(modalId);
+        }
+      }
+
+      // Close modal on Escape key
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+          const modals = document.querySelectorAll('.modal-overlay.active');
+          modals.forEach(modal => {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'unset';
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

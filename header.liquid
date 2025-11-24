@@ -1,0 +1,33 @@
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-content">
+      <div class="logo" onclick="scrollToSection('hero')">
+        <h2>Suhastha Creations</h2>
+        <span class="tagline">Authentic GI Tagged Products</span>
+      </div>
+      
+      <div class="nav-links" id="navLinks">
+        <a href="#home" onclick="event.preventDefault(); scrollToSection('hero')">Home</a>
+        <a href="#about" onclick="event.preventDefault(); scrollToSection('about')">About</a>
+        <a href="#gi-education" onclick="event.preventDefault(); scrollToSection('gi-education')">GI Tags</a>
+        <a href="#products" onclick="event.preventDefault(); scrollToSection('products')">Products</a>
+        <a href="#artisans" onclick="event.preventDefault(); scrollToSection('artisans')">Artisans</a>
+        <a href="#mission" onclick="event.preventDefault(); scrollToSection('mission')">Mission</a>
+        <a href="#contact" onclick="event.preventDefault(); scrollToSection('contact')">Contact</a>
+      </div>
+
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

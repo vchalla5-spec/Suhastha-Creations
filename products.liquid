@@ -1,0 +1,69 @@
+<section id="products" class="products section">
+  <div class="container">
+    <h2 class="section-title fade-in-up">Our Products</h2>
+    <p class="section-subtitle fade-in-up">
+      Discover our collection of authentic GI tagged products, each telling a story of heritage and craftsmanship
+    </p>
+    
+    <div class="products-grid">
+      <div class="product-card fade-in-up">
+        <div class="product-image">
+          <div class="product-icon">🎨</div>
+          <div class="gi-badge">GI Tagged</div>
+        </div>
+        <div class="product-content">
+          <h3>Handwoven Sarees</h3>
+          <p>Masterpieces woven by skilled artisans using traditional techniques passed down through generations.</p>
+          <button class="learn-more-btn" onclick="openModal('product-modal-1')">
+            Learn More
+          </button>
+          <button class="btn btn-primary product-btn">
+            Explore Handwoven Sarees
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card fade-in-up" style="animation-delay: 0.2s;">
+        <div class="product-image">
+          <div class="product-icon">👗</div>
+          <div class="gi-badge">GI Tagged</div>
+        </div>
+        <div class="product-content">
+          <h3>Dress Materials</h3>
+          <p>Beautifully woven materials combining traditional craftsmanship with contemporary appeal.</p>
+          <button class="learn-more-btn" onclick="openModal('product-modal-2')">
+            Learn More
+          </button>
+          <button class="btn btn-primary product-btn">
+            Explore Dress Materials
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card fade-in-up" style="animation-delay: 0.4s;">
+        <div class="product-image">
+          <div class="product-icon">🖼️</div>
+          <div class="gi-badge">GI Tagged</div>
+        </div>
+        <div class="product-content">
+          <h3>Traditional Handicrafts</h3>
+          <p>Authentic handicrafts showcasing rich cultural heritage and exceptional artistic skills.</p>
+          <button class="learn-more-btn" onclick="openModal('product-modal-3')">
+            Learn More
+          </button>
+          <button class="btn btn-primary product-btn">
+            Explore Traditional Handicrafts
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Products",
+  "settings": []
+}
+{% endschema %}

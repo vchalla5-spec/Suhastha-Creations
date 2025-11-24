@@ -1,0 +1,30 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero"
+    },
+    "about": {
+      "type": "about"
+    },
+    "gi-education": {
+      "type": "gi-education"
+    },
+    "products": {
+      "type": "products"
+    },
+    "artisan-stories": {
+      "type": "artisan-stories"
+    },
+    "mission": {
+      "type": "mission"
+    }
+  },
+  "order": [
+    "hero",
+    "about",
+    "gi-education",
+    "products",
+    "artisan-stories",
+    "mission"
+  ]
+}
